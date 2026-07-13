@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+
+<body>
+    <h1>Registration </h1>
+
+    <form onsubmit="return validate(this)">
+        <table>
+
+            <tr>
+                <td>
+                    <fieldset>
+                        <legend><b>General Information:</b></legend>
+                        <table>
+
+                            <tr>
+                                <td><b><label for="fname">First Name </label></b></td>
+                                <td><input type="text" name="fname" id="fname">
+                                    <span id="fnameErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><b><label for="lname">Last Name </label></b></td>
+                                <td><input type="text" name="lname" id="lname">
+                                    <span id="lnameErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><b><label for="gender">Gender</label></b></td>
+                                <td><input type="radio" name="gender" value="male" id="male">
+                                    <label for="male">Male</label>
+                                    <input type="radio" name="gender" value="female" id="female">
+                                    <label for="female">Female</label>
+                                    <span id="genderErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><b><label for="fathername">Father's Name</label></b></td>
+                                <td><input type="text" name="fathername" id="fathername">
+                                    <span id="fathernameErrMsg" style="color:red"></span>
+                                </td>
+                                <td><input type="file" name="fphoto" id="fphoto"></td>
+
+                            </tr>
+
+                            <tr>
+                                <td><b><label for="mothername">Mother's Name</label></b></td>
+                                <td><input type="text" name="mothername" id="mothername">
+                                    <span id="mothernameErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><b><label for="bloodgroup">Blood Group</label></b></td>
+                                <td><select name="bloodgroup" id="bloodgroup">
+                                        <option value="">--Select--</option>
+                                        <option value="a+">A+</option>
+                                        <option value="a-">A-</option>
+                                        <option value="b+">B+</option>
+                                        <option value="b-">B-</option>
+                                        <option value="ab+">AB+</option>
+                                        <option value="ab-">AB-</option>
+                                        <option value="o+">O+</option>
+                                        <option value="o-">O-</option>
+                                    </select>
+                                    <span id="bloodgroupErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><b><label for="religion">Religion</label></b></td>
+                                <td><select name="religion" id="religion">
+                                        <option value="">--Select--</option>
+                                        <option value="islam">Islam</option>
+                                        <option value="hindu">Hindu</option>
+                                        <option value="christian">Christian</option>
+                                        <option value="buddhist">Buddhist</option>
+                                        <option value="others">Others</option>
+                                    </select>
+                                    <span id="religionErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                </td>
+
+
+                <td>
+
+                    <fieldset>
+                        <legend><b>Contact Information:</b></legend>
+
+                        <table>
+
+                            <tr>
+                                <td><b>Email</b></td>
+                                <td><input type="email" name="email" id="email">
+                                    <span id="emailErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><b>Phone/Mobile</b></td>
+                                <td><input type="tel" name="phone" id="phone">
+                                    <span id="phoneErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><label for="website"></label><b>Website</b></td>
+                                <td><input type="url" name="website" id="website">
+                                    <span id="websiteErrMsg" style="color:red"></span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+                                <td><b><label for="address">Address</label></b></td>
+
+                                <td>
+                                    <table>
+                                        <tr>
+                                            <td colspan="2"><b>Present Address</b></td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <label for="country">Country</label><br>
+                                                <select id="country" name="country">
+                                                    <option value="">--Select--</option>
+                                                    <option>Bangladesh</option>
+                                                    <option>India</option>
+                                                    <option>USA</option>
+                                                </select>
+                                                <span id="countryErrMsg" style="color:red"></span>
+                                            </td>
+                                            <td>
+                                                <label for="city">City</label><br>
+                                                <select id="city" name="city">
+                                                    <option value="">--Select--</option>
+                                                    <option>Dhaka</option>
+                                                    <option>Chittagong</option>
+                                                    <option>Sylhet</option>
+                                                </select>
+                                                <span id="cityErrMsg" style="color:red"></span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">
+                                                <label for="address">Road/Street/City</label><br>
+                                                <textarea id="address" name="address" rows="3" cols="25"></textarea>
+                                                <span id="addressErrMsg" style="color:red"></span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">
+                                                <label for="postcode">Post Code</label><br>
+                                                <input type="text" id="postcode" name="postcode">
+                                                <span id="postcodeErrMsg" style="color:red"></span>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+
+
+                            </tr>
+                        </table>
+
+                    </fieldset>
+
+
+                </td>
+
+                <td>
+
+                    <fieldset>
+                        <legend><b>Account Information:</b></legend>
+
+                        <table>
+
+                            <tr>
+                                <td><b>Username</b></td>
+                                <td><input type="text" name="username" id="username">
+                                    <span id="usernameErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><b>Password</b></td>
+                                <td><input type="password" name="password" id="password">
+                                    <span id="passwordErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><b>Confirm Password</b></td>
+                                <td><input type="password" name="confirmpassword" id="confirmpassword">
+                                    <span id="confirmpasswordErrMsg" style="color:red"></span>
+                                </td>
+                            </tr>
+
+                        </table>
+
+                        <button type="submit">Register</button>
+
+                    </fieldset>
+                </td>
+            </tr>
+            <br>
+
+        </table>
+
+
+    </form>
+
+    <script>
+      function validate(x) {
+        const fname = x.fname.value;
+        const lname = x.lname.value;
+        const fathername = x.fathername.value;
+        const mothername = x.mothername.value;
+        const bloodgroup = x.bloodgroup.value;
+        const religion = x.religion.value;
+        const email = x.email.value;
+        const phone = x.phone.value;
+        const website = x.website.value;
+        const country = x.country.value;
+        const city = x.city.value;
+        const address = x.address.value;
+        const postcode = x.postcode.value;
+        const username = x.username.value;
+        const password = x.password.value;
+        const confirmpassword = x.confirmpassword.value;
+
+        let ids = ["fname", "lname", "gender", "fathername", "mothername", "bloodgroup",
+          "religion", "email", "phone", "website", "country", "city", "address",
+          "postcode", "username", "password", "confirmpassword"];
+        for (let i = 0; i < ids.length; i++) {
+          document.getElementById(ids[i] + "ErrMsg").innerHTML = "";
+        }
+
+        let flag = true;
+
+        if (fname === "") {
+          document.getElementById("fnameErrMsg").innerHTML = "First Name is empty";
+          flag = false;
+        }
+
+        if (lname === "") {
+          document.getElementById("lnameErrMsg").innerHTML = "Last Name is empty";
+          flag = false;
+        }
+
+        if (!x.gender.value) {
+          document.getElementById("genderErrMsg").innerHTML = "Please select Gender";
+          flag = false;
+        }
+
+        if (fathername === "") {
+          document.getElementById("fathernameErrMsg").innerHTML = "Father's Name is empty";
+          flag = false;
+        }
+
+        if (mothername === "") {
+          document.getElementById("mothernameErrMsg").innerHTML = "Mother's Name is empty";
+          flag = false;
+        }
+
+        if (bloodgroup === "") {
+          document.getElementById("bloodgroupErrMsg").innerHTML = "Please select Blood Group";
+          flag = false;
+        }
+
+        if (religion === "") {
+          document.getElementById("religionErrMsg").innerHTML = "Please select Religion";
+          flag = false;
+        }
+
+        if (email === "") {
+          document.getElementById("emailErrMsg").innerHTML = "Email is empty";
+          flag = false;
+        } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          document.getElementById("emailErrMsg").innerHTML = "Email is invalid";
+          flag = false;
+        }
+
+        if (phone === "") {
+          document.getElementById("phoneErrMsg").innerHTML = "Phone is empty";
+          flag = false;
+        } else if (!/^[0-9+\-\s()]{7,15}$/.test(phone)) {
+          document.getElementById("phoneErrMsg").innerHTML = "Phone is invalid";
+          flag = false;
+        }
+
+        if (website === "") {
+          document.getElementById("websiteErrMsg").innerHTML = "Website is empty";
+          flag = false;
+        } else if (!/^(https?:\/\/)?([\w-]+\.)+[\w-]{2,}(\/\S*)?$/.test(website)) {
+          document.getElementById("websiteErrMsg").innerHTML = "Website is invalid";
+          flag = false;
+        }
+
+        if (country === "") {
+          document.getElementById("countryErrMsg").innerHTML = "Please select Country";
+          flag = false;
+        }
+
+        if (city === "") {
+          document.getElementById("cityErrMsg").innerHTML = "Please select City";
+          flag = false;
+        }
+
+        if (address === "") {
+          document.getElementById("addressErrMsg").innerHTML = "Address is empty";
+          flag = false;
+        }
+
+        if (postcode === "") {
+          document.getElementById("postcodeErrMsg").innerHTML = "Post Code is empty";
+          flag = false;
+        }
+
+        if (username === "") {
+          document.getElementById("usernameErrMsg").innerHTML = "Username is empty";
+          flag = false;
+        }
+
+        if (password === "") {
+          document.getElementById("passwordErrMsg").innerHTML = "Password is empty";
+          flag = false;
+        } else {
+          let pwErrors = [];
+          if (password.length < 8) pwErrors.push("at least 8 characters");
+          if (!/[A-Z]/.test(password)) pwErrors.push("an uppercase letter");
+          if (!/[a-z]/.test(password)) pwErrors.push("a lowercase letter");
+          if (!/[0-9]/.test(password)) pwErrors.push("a number");
+          if (!/[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]/.test(password)) pwErrors.push("a special character");
+          if (/\s/.test(password)) pwErrors.push("no spaces");
+
+          if (pwErrors.length > 0) {
+            document.getElementById("passwordErrMsg").innerHTML = "Password must contain " + pwErrors.join(", ");
+            flag = false;
+          }
+        }
+
+        if (confirmpassword === "") {
+          document.getElementById("confirmpasswordErrMsg").innerHTML = "Confirm Password is empty";
+          flag = false;
+        } else if (password !== "" && password !== confirmpassword) {
+          document.getElementById("confirmpasswordErrMsg").innerHTML = "Passwords do not match";
+          flag = false;
+        }
+
+        return flag;
+      }
+    </script>
+
+</body>
+
+</html>
